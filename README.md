@@ -64,3 +64,4 @@ O projeto está estruturado da seguinte forma:
 - `run.bash`: Script para implantação das demonstrações e exibição dos links dos clientes para verificar a execução
 
 # sds
+# sds
