@@ -63,3 +63,4 @@ O projeto está estruturado da seguinte forma:
 - `n-loading-with-loading-balance/`: Pasta contendo a demonstração da Arquitetura 2
 - `run.bash`: Script para implantação das demonstrações e exibição dos links dos clientes para verificar a execução
 
+# sds
